@@ -12,7 +12,7 @@ export function SelectedProjects() {
     <section id="projects" aria-labelledby="projects-title" className="border-t border-line">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 md:py-32">
         <SectionHeading id="projects-title" index="01" eyebrow="Selected work" title="Real products, running real operations.">
-          Systems I designed and built for EDUZAH — used daily for sales, training and enrollment.
+          Systems I designed and built for a training company — used daily for sales, training and enrollment.
         </SectionHeading>
 
         <div className="grid gap-6 md:grid-cols-2 md:gap-8">

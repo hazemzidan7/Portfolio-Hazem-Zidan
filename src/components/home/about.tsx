@@ -28,7 +28,7 @@ export function About() {
               completed the preliminary stage of a Master&apos;s in Software Engineering.
             </p>
             <p>
-              At EDUZAH, an education and training company in Upper Egypt, I lead everything technical. Most of what I build runs inside it:
+              At an education and training company in Upper Egypt, I lead everything technical. Most of what I build runs inside it:
               the website and learning platform, the CRM our sales team uses every day, and the LMS for our training
               programs. Working this close to the business means I design for the people using the system — and I see
               what happens when it breaks.

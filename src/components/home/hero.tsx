@@ -11,7 +11,7 @@ export function Hero() {
         <div className="lg:col-span-7">
           <p data-rise className="mb-6 inline-flex items-center gap-2 font-mono text-xs text-muted">
             <span aria-hidden className="size-1.5 rounded-full bg-emerald-600" />
-            Head of Technology at EDUZAH · {site.location}
+            Head of Technology · {site.location}
           </p>
 
           <h1

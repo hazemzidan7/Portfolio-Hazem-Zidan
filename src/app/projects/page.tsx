@@ -5,7 +5,7 @@ import { ProjectsExplorer } from "@/components/projects-explorer";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Web applications, business systems and education platforms built by Hazem Zidan — including the EDUZAH CRM, LMS and Platform.",
+    "Web applications, business systems and education platforms built by Hazem Zidan — including a CRM, a learning management system and an education platform.",
   alternates: { canonical: "/projects" },
   openGraph: { url: "/projects" },
 };

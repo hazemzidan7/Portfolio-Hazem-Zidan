@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     "Frontend Engineer",
     "React",
     "Next.js",
-    "EDUZAH",
     "Egypt",
   ],
   alternates: { canonical: "/" },
@@ -62,7 +61,6 @@ const personJsonLd = {
   url: site.url,
   email: `mailto:${site.email}`,
   sameAs: [site.github, site.linkedin].filter(Boolean),
-  worksFor: { "@type": "Organization", name: "EDUZAH" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
