@@ -6,7 +6,11 @@ import { StackDiagram } from "@/components/hero/stack-diagram";
 
 export function Hero() {
   return (
-    <section id="top" aria-labelledby="hero-title" className="relative">
+    <section id="top" aria-labelledby="hero-title" className="relative overflow-hidden">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[34rem] w-[60rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(8,145,178,0.14),rgba(37,99,235,0.08),transparent)] blur-2xl"
+      />
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-32 sm:px-8 md:pt-40 lg:grid-cols-12 lg:gap-10 lg:pb-28">
         <div className="lg:col-span-7">
           <p data-rise className="mb-6 inline-flex items-center gap-2 font-mono text-xs text-muted">
@@ -20,7 +24,7 @@ export function Hero() {
             style={{ "--reveal-delay": "60ms" } as React.CSSProperties}
             className="text-[clamp(2.75rem,7.5vw,5.5rem)] font-medium leading-[0.95] tracking-[-0.035em]"
           >
-            Hazem Zidan
+            Hazem <span className="text-gradient">Zidan</span>
           </h1>
 
           <p

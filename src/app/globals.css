@@ -1,17 +1,18 @@
 @import "tailwindcss";
 
 /* ── Design tokens ─────────────────────────────────────────
-   One warm neutral scale, one accent. Nothing else. */
+   One cool neutral scale, one blue accent, one cyan for gradients. */
 @theme {
-  --color-paper: #f5f4ef;
-  --color-surface: #fbfaf7;
-  --color-ink: #141413;
-  --color-ink-soft: #2b2a27;
-  --color-muted: #5c5b55;
-  --color-line: #e3e1d9;
-  --color-line-strong: #cfccc1;
-  --color-accent: #c2410c;
-  --color-accent-soft: #f6e3d8;
+  --color-paper: #f6f8fb;
+  --color-surface: #ffffff;
+  --color-ink: #0b1220;
+  --color-ink-soft: #1e293b;
+  --color-muted: #4f5d73;
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e1;
+  --color-accent: #2563eb;
+  --color-accent-soft: #e0eaff;
+  --color-accent-2: #0891b2;
 
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
@@ -45,6 +46,14 @@
   [id] {
     scroll-margin-top: 5.5rem;
   }
+}
+
+/* ── Brand gradient (cyan → blue), large display text only ── */
+.text-gradient {
+  background: linear-gradient(100deg, var(--color-accent-2) 0%, var(--color-accent) 70%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 /* ── Scroll reveal ─────────────────────────────────────────

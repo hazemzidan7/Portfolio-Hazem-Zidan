@@ -14,7 +14,7 @@ export function Contact() {
     <section id="contact" aria-labelledby="contact-title" className="border-t border-line bg-ink text-paper">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 md:py-32">
         <p data-reveal className="font-mono text-xs text-paper/60">
-          <span className="text-[#f0895c]">04</span> / Contact
+          <span className="text-cyan-300">04</span> / Contact
         </p>
         <h2
           id="contact-title"
