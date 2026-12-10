@@ -1,6 +1,6 @@
-import { experience } from "@/data/experience";
 import { skills } from "@/data/skills";
 import { education } from "@/data/education";
+import { certifications, highlights } from "@/data/credentials";
 import { SectionHeading } from "@/components/section-heading";
 
 export function About() {
@@ -24,8 +24,8 @@ export function About() {
           <div data-reveal className="space-y-5 text-[17px] leading-relaxed text-ink-soft md:col-span-8">
             <p>
               I&apos;m a software developer with about four years of frontend experience, now working across the full
-              stack. I studied Computers and Information Technology, and I&apos;ve completed the preliminary stage of a
-              Master&apos;s in Software Engineering.
+              stack. I studied Computers and Information Technology — graduating first in my faculty — and I&apos;ve
+              completed the preliminary stage of a Master&apos;s in Software Engineering.
             </p>
             <p>
               I founded EDUZAH, an education and training company in Upper Egypt. Most of what I build runs inside it:
@@ -34,46 +34,22 @@ export function About() {
               what happens when it breaks.
             </p>
             <p>
-              I care about clear interfaces, data that stays correct, and access rules enforced where they can&apos;t be
-              bypassed. I also teach, and I use AI tools as part of a disciplined development workflow.
+              Alongside building, I&apos;ve taught web development and networking to more than 750 students. I care about
+              clear interfaces, data that stays correct, and access rules enforced where they can&apos;t be bypassed —
+              and I use AI tools as part of a disciplined development workflow.
             </p>
           </div>
         </div>
 
-        {/* Experience */}
-        <div className="mt-24 grid gap-8 md:grid-cols-12">
-          <h3 data-reveal className="font-mono text-xs text-muted md:col-span-3 md:pt-1">
-            Experience
-          </h3>
-          <ol className="md:col-span-9">
-            {experience.map((item) => (
-              <li
-                key={`${item.organization}-${item.role}`}
-                data-reveal
-                className="grid gap-2 border-t border-line py-7 first:border-t-0 first:pt-0 sm:grid-cols-[10rem_1fr] sm:gap-8"
-              >
-                <p className="font-mono text-xs text-muted sm:pt-1.5">
-                  {item.period}
-                  {item.current && <span className="sr-only"> (current)</span>}
-                </p>
-                <div>
-                  <h4 className="text-lg font-medium tracking-tight">
-                    {item.role} <span className="text-muted">· {item.organization}</span>
-                  </h4>
-                  <p className="mt-1.5 text-[15px] leading-relaxed text-muted">{item.summary}</p>
-                  <ul className="mt-3 space-y-1.5 text-[15px] leading-relaxed text-ink-soft">
-                    {item.highlights.map((h) => (
-                      <li key={h} className="flex gap-3">
-                        <span aria-hidden className="mt-[0.7em] h-px w-3 shrink-0 bg-line-strong" />
-                        {h}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
+        {/* Highlights */}
+        <dl data-reveal className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:mt-20 lg:grid-cols-4">
+          {highlights.map((h) => (
+            <div key={h.label} className="flex flex-col-reverse gap-2 bg-surface p-6 sm:p-7">
+              <dt className="text-sm leading-snug text-muted">{h.label}</dt>
+              <dd className="text-4xl font-medium tracking-tight sm:text-5xl">{h.value}</dd>
+            </div>
+          ))}
+        </dl>
 
         {/* Skills */}
         <div className="mt-20 grid gap-8 md:grid-cols-12">
@@ -108,9 +84,27 @@ export function About() {
             {education.map((e) => (
               <li key={e.qualification} className="border-l border-line-strong pl-4">
                 <p className="font-medium">{e.qualification}</p>
-                <p className="mt-1 text-sm text-muted">
-                  {[e.institution, e.period, e.note].filter(Boolean).join(" · ")}
-                </p>
+                <p className="mt-1 text-sm text-muted">{[e.institution, e.period].filter(Boolean).join(" · ")}</p>
+                {e.note && <p className="mt-1 text-sm font-medium text-accent">{e.note}</p>}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Certifications */}
+        <div className="mt-20 grid gap-8 md:grid-cols-12">
+          <h3 data-reveal className="font-mono text-xs text-muted md:col-span-3 md:pt-1">
+            Certificates
+          </h3>
+          <ul data-reveal className="md:col-span-9">
+            {certifications.map((c) => (
+              <li
+                key={c.name}
+                className="grid grid-cols-[1fr_auto] items-baseline gap-x-6 gap-y-0.5 border-b border-line py-3.5 first:pt-0 sm:grid-cols-[1fr_1fr_auto]"
+              >
+                <span className="font-medium">{c.name}</span>
+                <span className="order-3 col-span-2 text-sm text-muted sm:order-none sm:col-span-1">{c.issuer}</span>
+                <span className="font-mono text-xs text-muted">{c.year}</span>
               </li>
             ))}
           </ul>

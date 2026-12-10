@@ -132,6 +132,7 @@ and adjust `order`.
 | Experience | `src/data/experience.ts` |
 | Skills | `src/data/skills.ts` |
 | Education | `src/data/education.ts` |
+| Headline numbers, certificates | `src/data/credentials.ts` |
 
 To show LinkedIn, set `linkedin` in `src/data/site.ts` to the full profile URL — the hero
 and contact section pick it up automatically.

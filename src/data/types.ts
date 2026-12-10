@@ -70,6 +70,8 @@ export interface ExperienceItem {
   role: string;
   organization: string;
   period: string;
+  /** e.g. "Sohag, Egypt" or "Remote · Qatar" */
+  location?: string;
   current?: boolean;
   summary: string;
   highlights: string[];
@@ -78,6 +80,18 @@ export interface ExperienceItem {
 export interface SkillGroup {
   label: string;
   items: string[];
+}
+
+export interface Certification {
+  name: string;
+  issuer: string;
+  year: string;
+}
+
+export interface Highlight {
+  /** Short figure, e.g. "750+" */
+  value: string;
+  label: string;
 }
 
 export interface EducationItem {

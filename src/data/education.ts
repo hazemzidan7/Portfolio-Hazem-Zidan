@@ -7,7 +7,8 @@ export const education: EducationItem[] = [
   },
   {
     qualification: "Bachelor of Computers and Information Technology",
-    institution: "Egyptian E-Learning University",
+    institution: "Egyptian E-Learning University, Sohag",
     period: "2019 — 2023",
+    note: "Ranked 1st in faculty",
   },
 ];

@@ -18,6 +18,8 @@ export const site = {
     "Frontend Engineer",
   ],
   email: "hazemzidan833@gmail.com",
+  /** Shown in the contact section. Use international format. */
+  phone: "+20 115 841 4114",
   github: "https://github.com/hazemzidan7",
   /**
    * LinkedIn is not shown until the profile URL is confirmed.
@@ -30,5 +32,6 @@ export const navigation = [
   { label: "Home", href: "/#top", section: "top" },
   { label: "Projects", href: "/#projects", section: "projects" },
   { label: "About", href: "/#about", section: "about" },
+  { label: "Experience", href: "/#experience", section: "experience" },
   { label: "Contact", href: "/#contact", section: "contact" },
 ] as const;

@@ -61,3 +61,11 @@ export function LinkedInIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function PhoneIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 16 16" {...base} {...props}>
+      <path d="M5.5 2.5h-2a1 1 0 0 0-1 1.1A11 11 0 0 0 12.4 13.5a1 1 0 0 0 1.1-1v-2l-2.5-1-1.3 1.3a7.5 7.5 0 0 1-3.5-3.5L7.5 6 6.5 3.5Z" />
+    </svg>
+  );
+}

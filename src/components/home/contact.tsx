@@ -1,5 +1,5 @@
 import { site } from "@/data/site";
-import { ArrowUpRight, GitHubIcon, LinkedInIcon, MailIcon } from "@/components/icons";
+import { ArrowUpRight, GitHubIcon, LinkedInIcon, MailIcon, PhoneIcon } from "@/components/icons";
 import { CopyEmail } from "./copy-email";
 
 export function Contact() {
@@ -14,7 +14,7 @@ export function Contact() {
     <section id="contact" aria-labelledby="contact-title" className="border-t border-line bg-ink text-paper">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 md:py-32">
         <p data-reveal className="font-mono text-xs text-paper/60">
-          <span className="text-[#f0895c]">03</span> / Contact
+          <span className="text-[#f0895c]">04</span> / Contact
         </p>
         <h2
           id="contact-title"
@@ -40,7 +40,7 @@ export function Contact() {
           <CopyEmail email={site.email} />
         </div>
 
-        <ul data-reveal className="mt-16 grid gap-px overflow-hidden rounded-xl border border-paper/15 bg-paper/15 sm:grid-cols-2">
+        <ul data-reveal className="mt-16 grid gap-px overflow-hidden rounded-xl border border-paper/15 bg-paper/15 sm:grid-cols-3">
           {links.map((l) => (
             <li key={l.label} className="bg-ink">
               <a
@@ -61,6 +61,23 @@ export function Contact() {
               </a>
             </li>
           ))}
+          <li className="bg-ink">
+            <a
+              href={`tel:${site.phone.replace(/\s/g, "")}`}
+              className="group flex items-center justify-between gap-4 p-5 transition-colors hover:bg-paper/5"
+            >
+              <span className="flex items-center gap-3">
+                <PhoneIcon className="text-paper/60" />
+                <span>
+                  <span className="block text-sm font-medium">Phone</span>
+                  <span className="block font-mono text-xs text-paper/60" dir="ltr">
+                    {site.phone}
+                  </span>
+                </span>
+              </span>
+              <ArrowUpRight className="text-paper/60 transition-transform duration-300 ease-out-soft group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+          </li>
           <li className="bg-ink">
             <div className="flex items-center gap-3 p-5">
               <span aria-hidden className="size-1.5 rounded-full bg-emerald-500" />

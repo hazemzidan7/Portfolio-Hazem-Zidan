@@ -13,6 +13,8 @@ export function RevealObserver() {
 
   useEffect(() => {
     const show = (el: Element) => el.setAttribute("data-visible", "true");
+    // Tells the fail-safe in layout.tsx that reveal is working.
+    document.documentElement.setAttribute("data-reveal-ready", "");
 
     if (!("IntersectionObserver" in window)) {
       document.querySelectorAll("[data-reveal]").forEach(show);
@@ -28,7 +30,7 @@ export function RevealObserver() {
           }
         }
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.01 },
     );
 
     const watch = (root: ParentNode) =>
