@@ -7,7 +7,7 @@ export const site = {
   role: "Software Developer & Product Engineer",
   url: "https://portfolio-hazem-zidan.vercel.app",
   description:
-    "Hazem Zidan is a software developer and product engineer from Egypt. He builds web applications, business systems and education platforms, and founded EDUZAH.",
+    "Hazem Zidan is a software developer and product engineer from Egypt. He builds web applications, business systems and education platforms, and leads technology at EDUZAH.",
   intro:
     "I build digital products, web applications and business systems — with care for engineering quality, usability and real-world impact.",
   location: "Egypt",

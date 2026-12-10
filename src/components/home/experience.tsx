@@ -15,7 +15,7 @@ export function Experience() {
             </>
           }
         >
-          From IT operations and classrooms to founding a company and building its systems.
+          From IT operations and classrooms to leading the technology of a growing company.
         </SectionHeading>
 
         <ol className="relative md:ml-[25%]">

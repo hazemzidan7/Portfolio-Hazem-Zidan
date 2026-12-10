@@ -3,13 +3,13 @@ import type { ExperienceItem } from "./types";
 /** Professional experience, most recent first. Confirmed by Hazem. */
 export const experience: ExperienceItem[] = [
   {
-    role: "Founder & CEO",
+    role: "Head of Technology",
     organization: "EDUZAH",
     period: "Present",
     location: "Upper Egypt",
     current: true,
     summary:
-      "Founded an education and training company in Upper Egypt. I lead the company and build the software it runs on.",
+      "Responsible for the technical side of an education and training company in Upper Egypt: I design, build and run the software the company operates on.",
     highlights: [
       "Designed and built the EDUZAH Platform, CRM, LMS, internship system and course landing pages",
       "Turned day-to-day operations — enrollment, sales, accounting, training — into internal systems",

@@ -1,6 +1,6 @@
 # Hazem Zidan — Personal Portfolio
 
-Personal site of Hazem Zidan, Software Developer & Product Engineer and founder of EDUZAH.
+Personal site of Hazem Zidan, Software Developer & Product Engineer and Head of Technology at EDUZAH.
 
 Live: https://portfolio-hazem-zidan.vercel.app
 
