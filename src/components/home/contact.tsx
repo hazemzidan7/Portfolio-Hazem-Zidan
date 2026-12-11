@@ -40,7 +40,7 @@ export function Contact() {
           <CopyEmail email={site.email} />
         </div>
 
-        <ul data-reveal className="mt-16 grid gap-px overflow-hidden rounded-xl border border-paper/15 bg-paper/15 sm:grid-cols-3">
+        <ul data-reveal className="mt-16 grid gap-px overflow-hidden rounded-xl border border-paper/15 bg-paper/15 sm:grid-cols-2 lg:grid-cols-4">
           {links.map((l) => (
             <li key={l.label} className="bg-ink">
               <a
