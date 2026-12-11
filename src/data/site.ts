@@ -25,7 +25,7 @@ export const site = {
    * LinkedIn is not shown until the profile URL is confirmed.
    * Set it to the full profile URL to show it everywhere automatically.
    */
-  linkedin: undefined as string | undefined,
+  linkedin: "https://www.linkedin.com/in/hazem-ragab7" as string | undefined,
 } as const;
 
 export const navigation = [
